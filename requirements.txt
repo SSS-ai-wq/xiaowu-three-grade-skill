@@ -1,0 +1,15 @@
+# 三年级数学教程技能依赖
+requests>=2.28.1
+python-dotenv>=0.19.1
+
+# 三年级数学技能核心依赖
+# 1. requests - HTTP请求库（必须）
+# 2. python-dotenv - 环境变量管理（可选）
+
+# 安装命令：
+# pip install -r requirements.txt
+
+# 或者最小安装：
+# pip install requests
+
+# 基于已验证的一、二年级架构，确保完全兼容

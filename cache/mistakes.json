@@ -1,0 +1,15 @@
+{
+  "mistakes": [
+    {
+      "phone": "13800138009",
+      "password": "test123",
+      "question_text": "一个长方形长12米，宽8米，它的面积是多少平方米？",
+      "subject": "数学",
+      "wrong_answer": "20",
+      "correct_answer": "96",
+      "error_type": "概念错误",
+      "hint_level": "L2",
+      "timestamp": "2026-03-30T16:06:58.966940"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "question": "3245 + 1876 = ?",
+    "knowledge_point": "三年级综合应用题",
+    "user_info": {
+      "name": "三年级测试学生",
+      "grade": "三年级",
+      "phone": "13800000000",
+      "password": "test123456",
+      "user_id": 33
+    },
+    "grade": "三年级",
+    "timestamp": 1775787989.2309802,
+    "cached_at": "2026-04-10 10:26:29",
+    "cached_by": "ThirdGradeMathTutor"
+  }
+]
