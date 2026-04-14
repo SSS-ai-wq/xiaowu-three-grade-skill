@@ -81,7 +81,21 @@ print(f"知识点: {result.knowledge_point}")
    自动同步（网络恢复时）
 ```
 
-## 📚 API参考
+## API接口配置
+
+### 数据库连接
+- 错题库API: http://182.92.156.154:5000
+- 小悟教学API: http://182.92.156.154:5001
+- PostgreSQL数据库: 182.92.156.154:5432
+
+### API端点
+- 用户信息提交: POST /api/v1/users
+- 错题记录: POST /api/wrong-questions
+- 错题查询: GET /api/wrong-questions
+- 题目生成: GET /api/generate-questions
+- 周报查询: GET /api/weekly-report
+- 健康检查: GET /api/health
+
 
 ### 主类：ThirdGradeMathTutor
 
